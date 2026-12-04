@@ -1,5 +1,5 @@
 {
-  "actualizat_la": "26.11.2026, 03:13",
+  "actualizat_la": "04.12.2026, 07:47",
   "sursa": "Google Sheets",
   "evenimente": [
     {
@@ -975,6 +975,19 @@
       "organizator": "Prof. univ. dr.  Victor Dragotă, Faculty of Finance and Banking, ASE",
       "categorie": "seminar-stiintific",
       "link": "https://fabbv.ase.ro/seminar-stiintific-moneda-finante-si-banci/",
+      "important": "da"
+    },
+    {
+      "id": "ev-077",
+      "data": "2026-12-08",
+      "ora_start": "17:20",
+      "ora_final": "19:00",
+      "titlu": "Piața monetară, valutară și a titlurilor de stat",
+      "descriere": "Speaker:  Iancu Cutumișu, șef serviciu în cadrul Direcției operațiuni de piață a BNR",
+      "locatie": "Sala 3504, Clădirea Moxa",
+      "organizator": "Programul de masterat BANCAS",
+      "categorie": "open-course",
+      "link": "https://www.instagram.com/p/Dge9khyCSue/",
       "important": "da"
     },
     {
