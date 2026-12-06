@@ -1,5 +1,5 @@
 {
-  "actualizat_la": "04.12.2026, 07:47",
+  "actualizat_la": "06.12.2026, 19:12",
   "sursa": "Google Sheets",
   "evenimente": [
     {
@@ -991,6 +991,19 @@
       "important": "da"
     },
     {
+      "id": "ev-078",
+      "data": "2026-12-09",
+      "ora_start": "19:10",
+      "ora_final": "",
+      "titlu": "Curs deschis Management financiar strategic",
+      "descriere": "Invitat:  Mihai Căruntu, vicepreședinte al Asociației Analiștilor Financiar-Bancari din România (AAFBR) și analist senior în cadrul diviziei Corporate Finance a BRD-GSG",
+      "locatie": "Amfiteatrul 3M4, Clădirea Moxa",
+      "organizator": "Programul de masterat FISCALITATE",
+      "categorie": "open-course",
+      "link": "https://www.instagram.com/p/Dgm7kIJtgBW/",
+      "important": "da"
+    },
+    {
       "id": "ev-076",
       "data": "2026-12-15",
       "ora_start": "17:30",
@@ -1146,6 +1159,19 @@
       "link": "https://fabbv.ase.ro/2026/04/06/examenul-de-disertatie-2027-masters-exam-2027/",
       "text_buton": "Vezi condițiile",
       "persoana_contact": "Secretariat FABBV, secretariat@fin.ase.ro",
+      "important": "da"
+    },
+    {
+      "id": "an-024",
+      "adaugat_la": "2026-11-18",
+      "titlu": "Dăruiește bucurie de Crăciun",
+      "descriere": "Asociația Studenților Finanțiști organizează o campanie de strângere de donații, prin care își dorește să aducă bucurie și să pregătească un Crăciun mai frumos pentru cei mici!",
+      "valabil_de_la": "",
+      "valabil_pana_la": "2026-12-10",
+      "tip": "asfin",
+      "link": "https://www.instagram.com/p/Df4gScwtl4o/",
+      "text_buton": "Mai multe detalii",
+      "persoana_contact": "office@asfin.ase.ro",
       "important": "da"
     },
     {
@@ -1310,6 +1336,7 @@
     "business-week": "Business Week"
   },
   "tipuri_noi": {
-    "practica": "Practică"
+    "practica": "Practică",
+    "asfin": "ASFIN"
   }
 }
