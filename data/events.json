@@ -1,5 +1,5 @@
 {
-  "actualizat_la": "06.12.2026, 19:12",
+  "actualizat_la": "07.12.2026, 23:45",
   "sursa": "Google Sheets",
   "evenimente": [
     {
@@ -988,6 +988,19 @@
       "organizator": "Programul de masterat BANCAS",
       "categorie": "open-course",
       "link": "https://www.instagram.com/p/Dge9khyCSue/",
+      "important": "da"
+    },
+    {
+      "id": "ev-079",
+      "data": "2026-12-08",
+      "ora_start": "17:30",
+      "ora_final": "",
+      "titlu": "Curs deschis Guvernanta corporativa",
+      "descriere": "Invitat: 𝗜𝗼𝗮𝗻 𝗦𝘂𝗺𝗮𝗻𝗱𝗲𝗮-𝗦𝗶𝗺𝗶𝗼𝗻𝗲𝘀𝗰𝘂, Director Guvernanță Corporativă Sustenabilă și Piețe Financiare la Banca Transilvania",
+      "locatie": "Amfiteatrul 3M6, Clădirea Moxa",
+      "organizator": "Programul de masterat FINANTE CORPORATIVE",
+      "categorie": "open-course",
+      "link": "https://www.instagram.com/p/DgpucxINQ79/",
       "important": "da"
     },
     {
