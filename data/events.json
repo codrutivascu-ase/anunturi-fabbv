@@ -1,5 +1,5 @@
 {
-  "actualizat_la": "07.12.2026, 23:45",
+  "actualizat_la": "11.12.2026, 17:58",
   "sursa": "Google Sheets",
   "evenimente": [
     {
@@ -1014,6 +1014,19 @@
       "organizator": "Programul de masterat FISCALITATE",
       "categorie": "open-course",
       "link": "https://www.instagram.com/p/Dgm7kIJtgBW/",
+      "important": "da"
+    },
+    {
+      "id": "ev-080",
+      "data": "2026-12-14",
+      "ora_start": "19:10",
+      "ora_final": "",
+      "titlu": "Curs deschis Raportare financiara si audit",
+      "descriere": "Invitat: Tiberiu Chesoi, Director Daune Comerciale în cadrul COFACE România",
+      "locatie": "Amfiteatrul 3M2, Clădirea Moxa",
+      "organizator": "Programul de masterat FINANTE CORPORATIVE",
+      "categorie": "open-course",
+      "link": "https://www.instagram.com/p/DgzmIVONUnl/",
       "important": "da"
     },
     {
