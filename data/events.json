@@ -1,5 +1,5 @@
 {
-  "actualizat_la": "11.12.2026, 17:58",
+  "actualizat_la": "15.12.2026, 16:52",
   "sursa": "Google Sheets",
   "evenimente": [
     {
@@ -1276,6 +1276,19 @@
       "link": "https://fabbv.ase.ro/oportunitati-de-angajare/",
       "text_buton": "Mai multe detalii",
       "persoana_contact": "practicasiinternship@unicredit.ro",
+      "important": "da"
+    },
+    {
+      "id": "an-025",
+      "adaugat_la": "2026-12-15",
+      "titlu": "ECB Traineeships in Banking Supervision",
+      "descriere": "Traineeship, full time, Frankfurt am Main, Germany, €1,170 per month & an accommodation allowance",
+      "valabil_de_la": "",
+      "valabil_pana_la": "2027-01-11",
+      "tip": "oportunitate",
+      "link": "https://talent.ecb.europa.eu/careers/JobDetail/Traineeships-in-Banking-Supervision-Data-profile/15694",
+      "text_buton": "Mai multe detalii",
+      "persoana_contact": "",
       "important": "da"
     },
     {
