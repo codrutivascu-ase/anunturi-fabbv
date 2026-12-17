@@ -1,5 +1,5 @@
 {
-  "actualizat_la": "15.12.2026, 16:52",
+  "actualizat_la": "17.12.2026, 13:50",
   "sursa": "Google Sheets",
   "evenimente": [
     {
@@ -1289,6 +1289,19 @@
       "link": "https://talent.ecb.europa.eu/careers/JobDetail/Traineeships-in-Banking-Supervision-Data-profile/15694",
       "text_buton": "Mai multe detalii",
       "persoana_contact": "",
+      "important": "da"
+    },
+    {
+      "id": "an-026",
+      "adaugat_la": "2026-12-17",
+      "titlu": "Cabot - Junior Transfer Pricing consultant",
+      "descriere": "Trimite-ne CV-ul tău (la adresa office@cabot-tp.ro până pe 15 februarie 2027 cu precizarea «\nPentru Rol Fiscalitate – Prețuri de transfer » și spune-ne în câteva cuvinte de ce vrei să faci\nparte din echipa Cabot Transfer Pricing.",
+      "valabil_de_la": "",
+      "valabil_pana_la": "2027-02-15",
+      "tip": "oportunitate",
+      "link": "https://cabot-tp.ro/",
+      "text_buton": "Mai multe detalii",
+      "persoana_contact": "office@cabot-tp.ro",
       "important": "da"
     },
     {
